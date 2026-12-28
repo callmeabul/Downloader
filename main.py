@@ -210,7 +210,7 @@ def main() -> None:
         secret_token=WEBHOOK_SECRET,
         allowed_updates=Update.ALL_TYPES,
         drop_pending_updates=True,
-        bootstrap_retries=-1,
+        bootstrap_retries=0,
     )
 
 
