@@ -1,0 +1,2 @@
+python-telegram-bot[webhooks]==22.6
+yt-dlp>=2025.11.12,<2027
